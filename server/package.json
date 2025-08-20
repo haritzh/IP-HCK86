@@ -1,0 +1,40 @@
+{
+  "name": "ip-hck86",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "dev": "nodemon src/app.js",
+  "start": "node src/app.js",
+  "sequelize": "sequelize"
+}
+,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haritzh/IP-HCK86.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/haritzh/IP-HCK86/issues"
+  },
+  "homepage": "https://github.com/haritzh/IP-HCK86#readme",
+  "dependencies": {
+    "@google/genai": "^1.15.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "sequelize-cli": "^6.6.3"
+  }
+}
