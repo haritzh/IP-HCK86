@@ -1,5 +1,5 @@
 const { Router } = require('express');
-const { listPokemon, getPokemonById } = require('../controllers/pokemonController');
+const { listPokemon, getPokemonById } = require('../controllers/pokemonsController');
 
 const r = Router();
 
